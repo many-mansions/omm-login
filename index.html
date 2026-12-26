@@ -8,17 +8,13 @@
 <title>One Many Mansions</title>
 <style>
   :root {
-    /* TILE SIZE: how wide one tile is shown. Whole pixels only. */
-    --tile-size: 1024px;
+    /* STRIP WIDTH: how wide the strip on the right is. Whole pixels only. */
+    --strip-width: 20px;
   }
   html, body { height: 100%; margin: 0; overflow: hidden; }
   body {
-    background-color: #1A2459;
-    /* Shows tile.svg if there is one, otherwise tile.png. */
-    background-image: url("tile.svg"), url("tile.png");
-    background-size: var(--tile-size) auto;
-    background-position: 0 0;
-    background-repeat: repeat;
+    /* Matches the background of the sign-in side. */
+    background: #f4f6f9 url("strip.svg") right top / var(--strip-width) auto repeat-y;
   }
 </style>
 </head>

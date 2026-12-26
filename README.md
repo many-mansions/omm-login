@@ -14,5 +14,5 @@ Keep only this page in here. Never add client information, login details or file
 ## Change the tile size
 
 1. Open `index.html` and choose the pencil to edit it.
-2. Find `--tile-size: 640px;` near the top and change the number. Bigger numbers make bigger houses. Use whole numbers.
+2. Find `--tile-size: 1024px;` near the top and change the number. Bigger numbers make bigger houses. Use whole numbers.
 3. Choose **Commit changes**.

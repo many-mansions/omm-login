@@ -7,16 +7,24 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
 <title>One Many Mansions</title>
 <style>
-  :root {
-    /* STRIP WIDTH: how wide the strip on the right is. Whole pixels only. */
-    --strip-width: 20px;
-  }
+  :root { --strip-width: 20px; }
   html, body { height: 100%; margin: 0; overflow: hidden; }
   body {
-    /* Matches the background of the sign-in side. */
     background: #f4f6f9 url("strip.svg") right top / var(--strip-width) auto repeat-y;
+    font: 16px/1.5 "Salesforce Sans", "Segoe UI", Arial, sans-serif;
   }
+  /* One quiet line at the foot of the page. */
+  nav { position: absolute; bottom: 40px; right: calc(var(--strip-width) + 40px); display: flex; gap: 32px; }
+  a { padding: 8px 4px; color: #0B5CAB; text-decoration: none; }
+  a:hover { text-decoration: underline; background: #fff; }
+  a:focus-visible { outline: 3px solid #075BB5; outline-offset: 2px; background: #fff; }
+  .new { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 </style>
 </head>
-<body></body>
+<body>
+<nav aria-label="Staff links">
+  <a href="https://manymansions805.sharepoint.com/sites/SalesforceHelp" target="_blank" rel="noopener noreferrer">OMM Help<span class="new"> (opens in a new tab)</span></a>
+  <a href="https://manymansions805.sharepoint.com/" target="_blank" rel="noopener noreferrer">Staff SharePoint<span class="new"> (opens in a new tab)</span></a>
+</nav>
+</body>
 </html>

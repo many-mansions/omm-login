@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<title>One Many Mansions</title>
+<style>
+  :root {
+    /* TILE SIZE: how wide one tile is shown. Whole pixels only. */
+    --tile-size: 640px;
+  }
+  html, body { height: 100%; margin: 0; overflow: hidden; }
+  body {
+    background-color: #1A2459;
+    /* Shows tile.svg if there is one, otherwise tile.png. */
+    background-image: url("tile.svg"), url("tile.png");
+    background-size: var(--tile-size) auto;
+    background-position: 0 0;
+    background-repeat: repeat;
+  }
+</style>
+</head>
+<body></body>
+</html>
